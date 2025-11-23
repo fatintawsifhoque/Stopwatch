@@ -17,7 +17,7 @@ I built this because **browser alerts are terrible** — they’re easy to miss,
 
 ## 🚀 Try It Live
 
-👉 **[https://smart-stopwatch.vercel.app](https://smart-stopwatch.vercel.app)**
+👉 **[Stopwatch](https://stopwatch-nine-vert.vercel.app)**
 
 *(Works on all modern browsers — no installation needed!)*
 
